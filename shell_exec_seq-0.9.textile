@@ -1,0 +1,29 @@
+
+与えられたXMLの内容に従ってコマンドを順に実行していくモジュール。
+
+"shell_exec_seq.0.9.zip":http://cloud.github.com/downloads/xyn9/win32/shell_exec_seq.0.9.zip (2009.5.20)
+
+bc. Usage: shell_exec_seq.exe <xmlfile>
+
+h2. XML要素
+
+bc..   <exec
+    command = "コマンド"(必須)
+    action = "[edit | explore | find | open | print]"
+    params = "コマンドに渡すパラメータ"
+    wait = "タイムアウト(ミリ秒)"
+    style = "ウィンドースタイル"
+    work_dir = "作業ディレクトリ"
+    launch_dir = "起動ディレクトリ"
+  />
+
+  <wait
+    time = "待ち時間(ミリ秒)"(100～)
+  />
+
+  <cfg
+    on_error = "エラー時の処理[0:続行 | 1:その都度確認(デフォルト) | -1:中止]"
+  />
+
+  ルートの要素名は何でも可
+
