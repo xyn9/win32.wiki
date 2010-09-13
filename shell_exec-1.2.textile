@@ -1,0 +1,17 @@
+
+一時的に"properties"動作を封じた。
+
+"shell_exec.1.2.lzh":http://cloud.github.com/downloads/xyn9/win32/shell_exec.1.2.lzh (2007.11.10)
+
+bc.. 
+Usage: shell_exec.exe <command> [optios ...]
+
+Options:
+  -[edit|explore|find|open|print]
+  -params=<option>
+  -work_dir=<directory>
+  -launch_dir=<directory>
+  -wait=<msec>
+  -style=<0-11>
+
+
