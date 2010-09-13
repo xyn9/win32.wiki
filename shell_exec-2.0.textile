@@ -1,0 +1,35 @@
+
+コマンドラインからShellExecute(Ex)を呼び出すモジュール。
+
+"shell_exec.2.0.zip":http://cloud.github.com/downloads/xyn9/win32/shell_exec.2.0.zip (2009.5.20)
+
+bc.. 
+Usage: shell_exec.exe <コマンド> [オプション ...]
+
+オプション(いずれも省略可／大小文字区別なし):
+  /[edit | explore | find | open | print] 動作指定
+  /P:<option> コマンドに渡すパラメータ
+  /W:<msec>   タイムアウト(ミリ秒)
+  /S:<0-11>   ウィンドースタイル
+  /WD:<path>  作業ディレクトリ
+  /LD:<path>  起動ディレクトリ
+
+※ 空白を含む場合はダブルクォーテーションで囲む
+   (ダブルクォーテーション自体を含めたい場合はシングルクォーテーションで囲む)
+
+例1: ディレクトリを指定して起動
+    shell_exec.exe cmd /ld:C:\Perl
+    shell_exec.exe notepad /ld:C:\Perl
+
+例2: 7zipコマンドライン版でファイル圧縮
+  shell_exec.exe 7za.exe /P:'a -t7z -mx=9 archivefile.7z ".\My Documents\data\*.txt"' /LD:"C:\Documents and Settings\xxx"
+
+例3: 動作を指定
+  shell_exec.exe secret.html /edit
+
+
+
+h3. 参考URL
+* http://msdn.microsoft.com/ja-jp/library/bb762154.aspx
+* http://yokohama.cool.ne.jp/chokuto/urawaza/struct/SHELLEXECUTEINFO.html
+
