@@ -1,0 +1,26 @@
+
+動作種別を指定できるようにした。
+オプションパラメータのハイフンをひとつにした。
+モジュールのサイズを絞った。
+
+"shell_exec.1.1.lzh":http://cloud.github.com/downloads/xyn9/win32/shell_exec.1.1.lzh (2007.11.4)
+
+bc.. 
+Usage: shell_exec.exe <command> [optios ...]
+
+Options:
+  -[edit|explore|find|open|print|properties]
+  -params=<option>
+  -work_dir=<directory>
+  -launch_dir=<directory>
+  -wait=<msec>
+  -style=<0-11>
+
+
+
+h3. 謝辞
+
+bq. 
+  "SimpleOpt.h" by Brodie Thiesfield
+  http://code.jellycan.com/simpleopt/
+
