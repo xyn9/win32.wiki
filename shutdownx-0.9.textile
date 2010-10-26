@@ -18,6 +18,15 @@ Usage: shutdownx.exe <コマンド> [オプション ...]
   /F force  強制的に処理
   /T:<min>  タイマー(分)
 
+ショートカットキー:
+  @[Esc]@ キャンセル(タイマー作動中)
+  @[F1]@  ヘルプ表示 (GUI版のみ)
+
+
+
+|_. <small>実行画面</small>|
+|<a href="http://xyn9.github.com/win32/wiki/images/shutdownx-ss00.png" target="_blank"><img src="http://xyn9.github.com/win32/wiki/images/sylera-panel-m.png" width="251" height="384" alt="実行画面" title="実行画面" /></a>|
+
 
 h3. ライセンス
 
