@@ -30,6 +30,6 @@ Usage: shell_exec.exe <コマンド> [オプション ...]
 
 
 h3. 参考URL
-* http://msdn.microsoft.com/ja-jp/library/bb762154.aspx
-* http://yokohama.cool.ne.jp/chokuto/urawaza/struct/SHELLEXECUTEINFO.html
+* [[http://msdn.microsoft.com/ja-jp/library/bb762154.aspx]]
+* [[http://yokohama.cool.ne.jp/chokuto/urawaza/struct/SHELLEXECUTEINFO.html]]
 

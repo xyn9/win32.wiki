@@ -1,0 +1,26 @@
+
+コマンドラインで各種Windows終了処理をするモジュール。
+
+"shutdownx.0.9.zip":http://cloud.github.com/downloads/xyn9/win32/shutdownx.0.9.zip (2010.10.26)
+
+bc.. 
+Usage: shutdownx.exe <コマンド> [オプション ...]
+(コンソール版は shutdownx_c.exe)
+
+コマンド:
+  logoff        ログオフ
+  shutdown      シャットダウン
+  reboot        再起動
+  standby       スタンバイ
+  hibernate     休止状態(たぶん有効な場合のみ)
+
+オプション(省略可／大小文字区別なし):
+  /F force  強制的に処理
+  /T:<min>  タイマー(分)
+
+
+h3. ライセンス
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/3.0/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+
+
