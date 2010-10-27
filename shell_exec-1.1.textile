@@ -3,7 +3,7 @@
 オプションパラメータのハイフンをひとつにした。
 モジュールのサイズを絞った。
 
-"shell_exec.1.1.lzh":/xyn9/win32/blob/download/shell_exec.1.1.lzh (2007.11.4)
+"shell_exec.1.1.lzh":/xyn9/win32/raw/download/shell_exec.1.1.lzh (2007.11.4)
 
 bc.. 
 Usage: shell_exec.exe <command> [optios ...]

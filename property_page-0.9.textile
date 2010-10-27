@@ -1,6 +1,6 @@
 コマンドラインから、ファイルやフォルダのプロパティを表示させる。
 
-"property_page.0.9.lzh":/xyn9/win32/blob/download/property_page.0.9.lzh (2007.5.18)
+"property_page.0.9.lzh":/xyn9/win32/raw/download/property_page.0.9.lzh (2007.5.18)
 
 bc. Usage: property_page.exe <path>
 

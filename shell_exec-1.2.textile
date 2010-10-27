@@ -1,7 +1,7 @@
 
 一時的に"properties"動作を封じた。
 
-"shell_exec.1.2.lzh":/xyn9/win32/blob/download/shell_exec.1.2.lzh (2007.11.10)
+"shell_exec.1.2.lzh":/xyn9/win32/raw/download/shell_exec.1.2.lzh (2007.11.10)
 
 bc.. 
 Usage: shell_exec.exe <command> [optios ...]

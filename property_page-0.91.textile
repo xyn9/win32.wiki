@@ -2,6 +2,6 @@
 内部修正。
 ついでにモジュールサイズを絞った。
 
-"property_page.0.91.lzh":/xyn9/win32/blob/download/property_page.0.91.lzh (2007.11.5)
+"property_page.0.91.lzh":/xyn9/win32/raw/download/property_page.0.91.lzh (2007.11.5)
 
 bc. Usage: property_page.exe <filepath>

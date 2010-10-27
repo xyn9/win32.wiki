@@ -1,6 +1,6 @@
 
 実行ファイルなどのバージョン情報をXML出力する。
 
-"version_info.0.9.lzh":/xyn9/win32/blob/download/version_info.0.9.lzh (2007.7.11)
+"version_info.0.9.lzh":/xyn9/win32/raw/download/version_info.0.9.lzh (2007.7.11)
 
 bc. Usage: version_info.exe <path>
