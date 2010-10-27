@@ -1,6 +1,6 @@
 
 コマンドラインからShellExecute(Ex)を呼び出す。
 
-"shell_exec.0.9.lzh":http://cloud.github.com/downloads/xyn9/win32/shell_exec.0.9.lzh (2007.7.11)
+"shell_exec.0.9.lzh":/xyn9/win32/blob/download/shell_exec.0.9.lzh (2007.7.11)
 
 bc. Usage: shell_exec.exe <command> [options] [work_dir] [style] [wait]

@@ -1,7 +1,7 @@
 
 与えられたXMLの内容に従ってコマンドを順に実行していくモジュール。
 
-"shell_exec_seq.0.9.zip":http://cloud.github.com/downloads/xyn9/win32/shell_exec_seq.0.9.zip (2009.5.20)
+"shell_exec_seq.0.9.zip":/xyn9/win32/blob/download/shell_exec_seq.0.9.zip (2009.5.20)
 
 bc. Usage: shell_exec_seq.exe <xmlfile>
 

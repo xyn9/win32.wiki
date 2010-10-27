@@ -2,7 +2,7 @@
 終了待ちタイムアウトのデフォルト動作、およびオプションパラメータの指定方式を変更した。
 (オプションパラメータ解析は Brodie Thiesfield 氏作 "SimpleOptクラス":http://code.jellycan.com/simpleopt を使用)
 
-"shell_exec.1.0.lzh":http://cloud.github.com/downloads/xyn9/win32/shell_exec.1.0.lzh (2007.10.14)
+"shell_exec.1.0.lzh":/xyn9/win32/blob/download/shell_exec.1.0.lzh (2007.10.14)
 
 bc.. 
 Usage: shell_exec.exe <command> [options ...]
