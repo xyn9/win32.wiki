@@ -20,18 +20,24 @@ Usage: shutdownx.exe <コマンド> [オプション ...]
 
 ショートカットキー:
   [Esc] キャンセル(タイマー作動中)
-  [F1]  ヘルプ表示 (GUI版のみ)
+  [F 1]  ヘルプ表示(GUI版のみ)
 
 
 
 p. 
 
-|_. <small>実行画面</small>|
-|<a href="http://xyn9.github.com/win32/wiki/images/shutdownx-ss00.png" target="_blank"><img src="http://xyn9.github.com/win32/wiki/images/shutdownx-ss00.png" width="251" height="384" alt="実行画面" title="実行画面" /></a>|
+|=. <caption><small>実行画面</small></caption> |
+|=. <a href="http://xyn9.github.com/win32/wiki/images/shutdownx-ss00.png" target="_blank"><img src="http://xyn9.github.com/win32/wiki/images/shutdownx-ss00.png" alt="実行画面" title="実行画面" width="251" height="384" style="margin:auto;"></a> |
+
+
+
 
 
 h3. ライセンス
 
 This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/3.0/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+
+
+
 
 
