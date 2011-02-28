@@ -1,6 +1,6 @@
 実行ファイルなどのバージョン情報をXMLで出力するモジュール。
 
-"version_info.msxml.0.93.zip":/xyn9/win32/raw/download/version_info.msxml.0.93.zip (2009.5.13)
+"version_info.msxml.0.93.zip":https://github.com/downloads/xyn9/win32/version_info.msxml.0.93.zip (2009.5.13)
 
 bc. 
 Usage: version_info.exe <モジュールのパス> [出力先ファイル名]

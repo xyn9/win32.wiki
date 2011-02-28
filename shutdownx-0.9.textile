@@ -1,7 +1,7 @@
 
 コマンドラインで各種Windows終了処理をするモジュール。
 
-"shutdownx.0.9.zip":/xyn9/win32/raw/download/shutdownx.0.9.zip (2010.10.26)
+"shutdownx.0.9.zip":https://github.com/downloads/xyn9/win32/shutdownx.0.9.zip (2010.10.26)
 
 bc.. 
 Usage: shutdownx.exe <コマンド> [オプション ...]
