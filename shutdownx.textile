@@ -43,7 +43,7 @@ This work is licensed under the Creative Commons Attribution-NonCommercial-Share
 
 h2. logs
 
-*2010-10-26 - v0.9
+* 2010-10-26 - v0.9
 
 
 
