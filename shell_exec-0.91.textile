@@ -1,6 +1,0 @@
-
-起動時のディレクトリを指定できるようにした。
-
-"shell_exec.0.91.lzh":https://github.com/downloads/xyn9/win32/shell_exec.0.91.lzh (2007.7.26)
-
-bc. Usage: shell_exec.exe <command> [options] [work_dir] [style] [wait] [launch_dir]

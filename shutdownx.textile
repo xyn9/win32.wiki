@@ -1,7 +1,7 @@
 
 コマンドラインで各種Windows終了処理をするモジュール。
 
-"shutdownx.0.9.zip":https://github.com/downloads/xyn9/win32/shutdownx.0.9.zip (2010.10.26)
+"shutdownx.0.9.zip":https://github.com/downloads/xyn9/win32/shutdownx.0.9.zip
 
 bc.. 
 Usage: shutdownx.exe <コマンド> [オプション ...]
@@ -36,6 +36,15 @@ p.
 h3. ライセンス
 
 This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/3.0/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+
+
+
+
+
+h2. logs
+
+*2010-10-26 - v0.9
+
 
 
 

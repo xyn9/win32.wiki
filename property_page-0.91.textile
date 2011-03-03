@@ -1,7 +1,0 @@
-
-内部修正。
-ついでにモジュールサイズを絞った。
-
-"property_page.0.91.lzh":https://github.com/downloads/xyn9/win32/property_page.0.91.lzh (2007.11.5)
-
-bc. Usage: property_page.exe <filepath>
