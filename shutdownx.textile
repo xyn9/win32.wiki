@@ -27,7 +27,7 @@ Usage: shutdownx.exe <コマンド> [オプション ...]
 p. 
 
 |=. <caption><small>実行画面</small></caption> |
-|=. <a href="./images/shutdownx-ss00.png" target="_blank"><img src="./images/shutdownx-ss00.png" alt="実行画面" title="実行画面" width="251" height="384" style="margin:auto;" /></a> |
+|=. <a href="/xyn9/win32/wiki/images/shutdownx-ss00.png" target="_blank"><img src="/xyn9/win32/wiki/images/shutdownx-ss00.png" alt="実行画面" title="実行画面" width="251" height="384" style="margin:auto;" /></a> |
 
 
 
