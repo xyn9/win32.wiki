@@ -1,7 +1,7 @@
 
 コマンドラインからShellExecute(Ex)を呼び出すモジュール。
 
-"shell_exec.2.0.zip":https://github.com/downloads/xyn9/win32/shell_exec.2.0.zip
+"shell_exec.2.0.zip":/downloads/xyn9/win32/shell_exec.2.0.zip
 
 bc.. 
 Usage: shell_exec.exe <コマンド> [オプション ...]

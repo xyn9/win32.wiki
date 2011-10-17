@@ -1,7 +1,7 @@
 
 ファイル・フォルダのプロパティを表示するモジュール。
 
-"property_page.0.92.zip":https://github.com/downloads/xyn9/win32/property_page.0.92.zip
+"property_page.0.92.zip":/downloads/xyn9/win32/property_page.0.92.zip
 
 bc. Usage: property_page.exe <filepath>
 
