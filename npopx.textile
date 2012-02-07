@@ -1,4 +1,3 @@
-
 オプション拡張版 "nPOP":http://www.nakka.com/soft/npop/
 
 "npopx.0.9.zip":/downloads/xyn9/win32/npopx.0.9.zip
@@ -27,8 +26,9 @@ Usage: npopx.exe [/a:account] [mbx:[conin$ | filepath]] [mailto:[mail]?[... Body
 h3. ライセンス
 
 h4. オリジナルnPOP
+
 bq.. Copyright (C) 1996-2010 by Nakashima Tomoaki. All rights reserved.
-  http://www.nakka.com/
+  "http://www.nakka.com/":http://www.nakka.com/
 
 
 
