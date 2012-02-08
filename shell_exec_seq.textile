@@ -1,5 +1,5 @@
 
-与えられたXMLの内容に従ってコマンドを順に実行していくモジュール。
+与えられたXMLの内容に従ってコマンドを順に実行していくモジュール．
 
 "shell_exec_seq.0.91.zip":/downloads/xyn9/win32/shell_exec_seq.0.91.zip (2011.03.03)
 

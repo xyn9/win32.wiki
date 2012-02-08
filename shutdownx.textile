@@ -1,4 +1,4 @@
-コマンドラインで各種Windows終了処理をするモジュール。
+コマンドラインで各種Windows終了処理をするモジュール．
 
 "shutdownx.0.9.zip":/downloads/xyn9/win32/shutdownx.0.9.zip
 
