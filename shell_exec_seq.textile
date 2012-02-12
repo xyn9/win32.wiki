@@ -1,7 +1,7 @@
 
 与えられたXMLの内容に従ってコマンドを順に実行していくモジュール．
 
-"shell_exec_seq.0.91.zip":/downloads/xyn9/win32/shell_exec_seq.0.91.zip (2011.03.03)
+"shell_exec_seq.0.92.zip":/downloads/xyn9/win32/shell_exec_seq.0.92.zip
 
 bc. Usage: shell_exec_seq.exe <xmlfile>
 
@@ -15,6 +15,7 @@ bc..   <exec
     style = "ウィンドースタイル"
     work_dir = "作業ディレクトリ"
     launch_dir = "起動ディレクトリ"
+    priority = "プロセス基本優先度"
   />
 
   <wait
@@ -33,6 +34,8 @@ bc..   <exec
 
 h2. logs
 
+* 2012-02-12 - v.0.92
+** プロセス基本優先度を設定できるようにした．(priority 属性)
 * 2011-03-03 - v.0.91
 * 2009-05-19 - v.0.9
 
