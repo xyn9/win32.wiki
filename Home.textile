@@ -8,6 +8,9 @@ p(. Win32 modules.
 
 h2. Updates
 
+* 2012-02-12
+** [[shell_exec]] v2.1
+** [[shell_exec_seq]] v0.92
 * 2012-02-08
 ** [[npopx]] v0.91
 * 2012-02-07
