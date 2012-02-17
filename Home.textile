@@ -8,6 +8,8 @@ p(. Win32 modules.
 
 h2. Updates
 
+* 2012-02-17
+** [[shell_exec]] v2.1.2
 * 2012-02-14
 ** [[shell_exec]] v2.1.1
 ** [[shell_exec_seq]] v0.93
