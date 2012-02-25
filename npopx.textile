@@ -1,6 +1,6 @@
 オプション拡張版 "nPOP":http://www.nakka.com/soft/npop/
 
-"npopx.0.91.2.zip":/downloads/xyn9/win32/npopx.0.91.2.zip
+"npopx.0.91.3.zip":/downloads/xyn9/win32/npopx.0.91.3.zip
 
 bc.. 
 Usage: npopx.exe [/a:account] [mbx:[conin$ | filepath]] [mailto:[mail]?[... Body=[conin$ | @file:filepath]]]
@@ -36,6 +36,7 @@ bq.. Copyright (C) 1996-2010 by Nakashima Tomoaki. All rights reserved.
 
 h2. logs
 
+* 2012-02-25 - v0.91.3 (draft#2 fix)
 * 2012-02-24 - v0.91.2 (draft#2 fix)
 * 2012-02-21 - v0.91.1 (draft#2 fix)
 * 2012-02-08 - v0.91 (draft#2)
