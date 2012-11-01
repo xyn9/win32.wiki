@@ -1,20 +1,21 @@
 与えられたXMLの内容に従ってコマンドを順に実行していくモジュール．
 
-"shell_exec_seq.0.93.zip":/downloads/xyn9/win32/shell_exec_seq.0.93.zip
+"shell_exec_seq.0.94.zip":/downloads/xyn9/win32/shell_exec_seq.0.94.zip
 
 bc. Usage: shell_exec_seq.exe <xmlfile>
 
 h2. XML要素
 
 bc..   <exec
-    command = "コマンド"(必須)
-    action = "[edit | explore | find | open | print]"
+    command = "コマンド(必須)"
+    action = "動作指定[edit | explore | find | open(デフォルト) | print]"
     params = "コマンドに渡すパラメータ"
-    wait = "タイムアウト(ミリ秒)"
+    timeout = "起動または終了待ちタイムアウト(ミリ秒)"
     style = "ウィンドースタイル"
     work_dir = "作業ディレクトリ"
     launch_dir = "起動ディレクトリ"
     priority = "プロセス基本優先度"
+    runcheck = "起動確認[0:無(デフォルト) | 1:有]"
   />
 
   <wait
@@ -31,8 +32,18 @@ bc..   <exec
 
 
 
+h2. 関連項目
+
+* [[shell_exec]]
+
+
+
+
+
 h2. logs
 
+* 2012-11-01 - v.0.94
+** プロセスが起動したかを(いちおう)確認できるようにした．(runcheck 属性)
 * 2012-02-14 - v.0.93
 * 2012-02-12 - v.0.92
 ** プロセス基本優先度を設定できるようにした．(priority 属性)
