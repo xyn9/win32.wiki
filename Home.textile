@@ -1,7 +1,7 @@
 h1. win32
 
-* "download list":../downloads
-* "wiki list":./_pages
+* "download list":/xyn9/win32/downloads
+* "wiki list":/xyn9/win32/wiki/_pages
 
 
 
