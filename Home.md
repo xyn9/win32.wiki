@@ -1,1 +1,0 @@
-Welcome to the win32-test wiki!
