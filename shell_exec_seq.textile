@@ -1,6 +1,6 @@
 与えられたXMLの内容に従ってコマンドを順に実行していくモジュール．
 
-"shell_exec_seq.0.95.zip":/downloads/xyn9/win32/shell_exec_seq.0.95.zip
+"shell_exec_seq.0.95.zip":files/shell_exec_seq.0.95.zip
 
 bc. Usage: shell_exec_seq.exe <xmlfile>
 

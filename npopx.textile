@@ -1,6 +1,6 @@
 オプション拡張版 "nPOP":http://www.nakka.com/soft/npop/
 
-"npopx.0.91.3.zip":/downloads/xyn9/win32/npopx.0.91.3.zip
+"npopx.0.91.3.zip":files/npopx.0.91.3.zip
 
 bc.. 
 Usage: npopx.exe [/a:account] [mbx:[conin$ | filepath]] [mailto:[mail]?[... Body=[conin$ | @file:filepath]]]
