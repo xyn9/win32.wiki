@@ -1,7 +1,7 @@
 
 ファイル・フォルダのプロパティを表示するモジュール．
 
-"property_page.0.92.zip":files/property_page.0.92.zip
+"property_page.0.93.zip":files/property_page.0.93.zip
 
 bc. Usage: property_page.exe <filepath>
 
@@ -11,6 +11,8 @@ bc. Usage: property_page.exe <filepath>
 
 h2. logs
 
+* 2015-05-23 - v.0.93
+** ほぼ何も修正していない修正．
 * 2009-05-13 - v.0.92
 * 2007-11-05 - v.0.91
 ** 内部修正．

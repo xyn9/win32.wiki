@@ -1,0 +1,56 @@
+ファイルパス一覧を他のアプリケーションへD&Dできるようにするモジュール．
+
+"flbox.0.9.zip":files/flbox.0.9.zip
+
+bc.. 
+Usage: flbox.exe <filelist>
+
+filelist:
+  ・コマンド等の標準出力リダイレクト．
+  ・対象ファイルパス一覧(改行区切)を記述したテキストファイル．
+  ※ このうち無効と判断されたパスは除外されるので注意
+
+    例）dir /B *.txt | flbox.exe
+        flbox.exe<filelist.txt
+        flbox.exe filelist.txt
+
+
+
+h3. ショートカットキー
+
+|_.キー|_.動作|
+|@[Esc]@|終了|
+|@[F1]@|クレジット表示|
+|@[F5]@|テキストファイルのリロード(標準出力から読み込んだ場合は不可)|
+|-@[Del]@-|-選択したものを対象リスト上から取り除く-|
+|@[Enter]@またはダブルクリック|キャレット位置のファイルのプロパティ(ダイアログ)を表示する．|
+|@[Ctrl]@ ＋ @[A]@|すべて選択|
+
+その他の操作はエクスプローラーとほぼ同様
+(@[Ctrl]@ ＋ @[↑]@(@[←]@)@[↓]@(@[→]@) でキャレットの移動→ @[Space]@で選択切替等)
+
+
+h3. 実行画面
+
+p. 
+
+!{border:soid 1px gray;}images/flbox-ss00.png(実行画面)!
+
+
+
+h3. ライセンス
+
+bq. This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/3.0/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+
+
+
+
+
+h2. logs
+
+* 2015-05-23 - v0.9
+
+
+
+
+
