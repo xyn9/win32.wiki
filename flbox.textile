@@ -1,6 +1,6 @@
 ファイルパス一覧を他のアプリケーションへD&Dできるようにするモジュール．
 
-"flbox.0.9.zip":files/flbox.0.9.zip
+"flbox.0.91.zip":files/flbox.0.91.zip
 
 bc.. 
 Usage: flbox.exe <filelist>
@@ -22,7 +22,7 @@ h3. ショートカットキー
 |@[Esc]@|終了|
 |@[F1]@|クレジット表示|
 |@[F5]@|テキストファイルのリロード(標準出力から読み込んだ場合は不可)|
-|-@[Del]@-|-選択したものを対象リスト上から取り除く-|
+|@[Del]@|選択したものを対象リスト上から取り除く|
 |@[Enter]@またはダブルクリック|キャレット位置のファイルのプロパティ(ダイアログ)を表示する．|
 |@[Ctrl]@ ＋ @[A]@|すべて選択|
 
@@ -48,6 +48,8 @@ bq. This work is licensed under the Creative Commons Attribution-NonCommercial-S
 
 h2. logs
 
+* 2015-05-24 - v0.91
+** [Del]キーの不具合修正など．
 * 2015-05-23 - v0.9
 
 
