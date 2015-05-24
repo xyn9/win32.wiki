@@ -50,9 +50,9 @@ bq. This work is licensed under the Creative Commons Attribution-NonCommercial-S
 h2. logs
 
 * 2015-05-25 - v0.92
-** @[Enter]@キー／ダブルクリックはファイルを開く動作とし、プロパティダイアログの表示は@[Alt]@ ＋ @[Enter]@に割り当てた．
+** @[Enter]@ キー／ダブルクリックはファイルを開く動作とし、プロパティダイアログの表示は @[Alt]@ ＋ @[Enter]@ に割り当てた．
 * 2015-05-24 - v0.91
-** @[Del]@キーの不具合修正など．
+** @[Del]@ キーの不具合修正など．
 * 2015-05-23 - v0.9
 
 
