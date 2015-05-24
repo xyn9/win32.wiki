@@ -9,6 +9,8 @@ h1. win32
 
 h2. Updates
 
+* 2015-05-24
+** [[flbox]] v0.91
 * 2015-05-23
 ** [[flbox]] v0.9
 ** [[property_page]] v0.93
