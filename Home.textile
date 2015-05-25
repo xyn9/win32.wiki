@@ -1,6 +1,8 @@
 h1. win32
 
+<!-- 
 * "downloads":/xyn9/win32/downloads
+ -->
 * "wiki index":/xyn9/win32/wiki/_pages
 
 
@@ -10,6 +12,7 @@ h1. win32
 h2. Updates
 
 * 2015-05-25
+** [[shutdownx]] v0.91
 ** [[flbox]] v0.92
 * 2015-05-24
 ** [[flbox]] v0.91
