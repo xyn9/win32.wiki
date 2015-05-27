@@ -1,6 +1,6 @@
 コマンドラインで各種Windows終了処理をするモジュール．
 
-"shutdownx.0.91.zip":files/shutdownx.0.91.zip
+"shutdownx.0.92.zip":files/shutdownx.0.92.zip
 
 bc.. 
 Usage: shutdownx.exe <コマンド> [オプション ...]
@@ -41,6 +41,8 @@ bq. This work is licensed under the Creative Commons Attribution-NonCommercial-S
 
 h2. logs
 
+* 2015-05-27 - v.0.92
+** "libstd":http://github.com/xyn9/libstd 更新に伴う修正
 * 2015-05-25 - v0.91
 ** 内部修正
 * 2010-10-26 - v0.9

@@ -1,6 +1,6 @@
 コマンドラインからShellExecute(Ex)を呼び出すモジュール．
 
-"shell_exec.2.2.1.zip":files/shell_exec.2.2.1.zip
+"shell_exec.2.2.2.zip":files/shell_exec.2.2.2.zip
 
 bc.. 
 Usage: shell_exec.exe <コマンド> [オプション ...]
@@ -43,6 +43,8 @@ h3. 参考URL
 
 h2. logs
 
+* 2015-05-27 - v.2.2.2
+** "libstd":http://github.com/xyn9/libstd 更新に伴う修正
 * 2012-11-03 - v.2.2.1
 * 2012-11-01 - v.2.2
 ** プロセスが起動したかを(いちおう)確認できるようにした．(/RC: オプション)
