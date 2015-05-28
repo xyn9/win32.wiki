@@ -9,9 +9,13 @@ h1. win32
 
 h2. Updates
 
+* 2015-05-28
+** [[shell_exec_seq]] v0.96
+** [[shell_exec]] v2.2.3
+** [[property_page]] v0.94
+** [[flbox]] v0.93
 * 2015-05-27
 ** [[version_info]] v1.0
-** [[shell_exec]] v2.2.2
 ** [[shutdownx]] v0.92
 * 2015-05-25
 ** [[shutdownx]] v0.91

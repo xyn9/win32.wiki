@@ -1,6 +1,6 @@
 与えられたXMLの内容に従ってコマンドを順に実行していくモジュール．
 
-"shell_exec_seq.0.95.zip":files/shell_exec_seq.0.95.zip
+"shell_exec_seq.0.96.zip":files/shell_exec_seq.0.96.zip
 
 bc. Usage: shell_exec_seq.exe <xmlfile>
 
@@ -42,6 +42,9 @@ h2. 関連項目
 
 h2. logs
 
+* 2015-05-27 - v.0.96
+** [[shell_exec]] 更新に伴う修正．
+** "libstd":http://github.com/xyn9/libstd 更新に伴う修正．
 * 2012-11-03 - v.0.95
 * 2012-11-01 - v.0.94
 ** プロセスが起動したかを(いちおう)確認できるようにした．(runcheck 属性)

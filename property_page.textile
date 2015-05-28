@@ -11,6 +11,8 @@ bc. Usage: property_page.exe <filepath>
 
 h2. logs
 
+* 2015-05-27 - v.0.94
+** "libstd":http://github.com/xyn9/libstd 更新に伴う修正．
 * 2015-05-23 - v.0.93
 ** ほぼ何も修正していない修正．
 * 2009-05-13 - v.0.92
