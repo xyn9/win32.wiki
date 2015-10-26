@@ -9,6 +9,8 @@ h1. win32
 
 h2. Updates
 
+* 2015-10-26
+** [[flbox]] v0.931
 * 2015-05-28
 ** [[shutdownx]] v0.99
 ** [[shell_exec_seq]] v0.96
