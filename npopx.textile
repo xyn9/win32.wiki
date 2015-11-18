@@ -3,7 +3,7 @@
 "npopx.0.91.3.zip":files/npopx.0.91.3.zip
 
 bc.. 
-Usage: npopx.exe [/a:account] [mbx:[conin$ | filepath]] [mailto:[mail]?[... Body=[conin$ | @file:filepath]]]
+Usage: npopx.exe [/a:account] [[mbx:[conin$ | filepath]] | [mailto:[mail]?[... Body=[conin$ | @file:filepath]]]]
 (Unicode版は npopx_u.exe)
 
 オプション(省略可／大小文字区別なし):
@@ -36,6 +36,8 @@ bq.. Copyright (C) 1996-2010 by Nakashima Tomoaki. All rights reserved.
 
 h2. logs
 
+* 2015-11-19 - v0.91.3
+** 説明文のコマンドライン書式修正のみ
 * 2012-02-25 - v0.91.3 (draft#2 fix)
 * 2012-02-24 - v0.91.2 (draft#2 fix)
 * 2012-02-21 - v0.91.1 (draft#2 fix)
@@ -43,7 +45,6 @@ h2. logs
 ** 文字列の括りにシングルクォートも使えるようにした．
 ** mbxオプションでは全メッセージを読込み対象にした．また、起動時は編集画面ではなく送信箱を表示するようにした．
 * 2012-02-07 - v0.9 (draft#1)
-
 
 
 
