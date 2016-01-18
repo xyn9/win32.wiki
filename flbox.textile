@@ -1,6 +1,6 @@
 ファイルパス一覧を他のアプリケーションへD&Dできるようにするモジュール．
 
-"flbox.0.932.zip":files/flbox.0.932.zip
+"flbox.0.95.3.zip":files/flbox.0.95.3.zip
 
 bc.. 
 Usage: flbox.exe <filelist>
@@ -19,16 +19,25 @@ filelist:
 h3. ショートカットキー
 
 |_.キー|_.動作|
-|@[Esc]@|終了|
-|@[F1]@|クレジット表示|
-|@[F5]@|テキストファイルのリロード(標準出力から読み込んだ場合は不可)|
-|@[Del]@|選択したものを対象リスト上から取り除く|
+|@[Esc]@|終了．|
+|@[F1]@|クレジット表示．|
+|@[F5]@|リロード．|
+|@[Del]@|選択したものを一覧から取り除く．|
 |@[Enter]@またはダブルクリック|キャレット位置のファイルを開く．|
 |@[Alt]@ ＋ @[Enter]@|キャレット位置のファイルのプロパティ(ダイアログ)を表示する．|
-|@[Ctrl]@ ＋ @[A]@|すべて選択|
+|@[Ctrl]@ ＋ @[A]@|すべて選択．|
 
-その他の操作はエクスプローラーとほぼ同様
+その他の操作はエクスプローラー等とほぼ同様．
 (@[Ctrl]@ ＋ @[↑]@(@[←]@)@[↓]@(@[→]@) でキャレットの移動→ @[Space]@で選択切替等)
+
+
+
+h3. 外部モジュールの使用
+
+"PATA氏":http://www5d.biglobe.ne.jp/~pata/ 作&quot;"OleDragDrop.dll(ver 1.10)":http://www5d.biglobe.ne.jp/~pata/wintool.htm#OleDragDrop" を外部モジュールとして使うことで、エクスプローラーへのドロップが可能になります．
+ "作者頒布サイト(http://www5d.biglobe.ne.jp/~pata/wintool.htm#OleDragDrop)":http://www5d.biglobe.ne.jp/~pata/wintool.htm#OleDragDrop より @OleDragDrop110.LZH@ をダウンロードし、アーカイブに含まれる @OleDragDrop.dll@ を @flbox.exe@ と同じパスに置いて下さい．
+起動時、モジュールが有効ならばタイトルバー文字列末尾に @＋@ が付きます．
+
 
 
 h3. 実行画面
@@ -49,6 +58,10 @@ bq. This work is licensed under the Creative Commons Attribution-NonCommercial-S
 
 h2. logs
 
+* 2016-01-18 - v0.95.3
+** D&D機能に外部モジュール "OleDragDrop.dll(ver 1.10)":http://www5d.biglobe.ne.jp/~pata/wintool.htm#OleDragDrop ((c)1998,2002 "PATA":http://www5d.biglobe.ne.jp/~pata/.) を使用できるようにした．
+** 水平スクロールバー．
+** リロード動作の改善．
 * 2015-11-18 - v0.932
 * 2015-10-26 - v0.931
 ** D&D後も選択状態を維持することにした．
