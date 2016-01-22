@@ -1,6 +1,6 @@
 ファイルパス一覧を他のアプリケーションへD&Dできるようにするモジュール．
 
-"flbox.0.95.3.zip":files/flbox.0.95.3.zip
+"flbox.0.96.2.zip":files/flbox.0.96.2.zip
 
 bc.. 
 Usage: flbox.exe <filelist>
@@ -25,6 +25,7 @@ h3. ショートカットキー
 |@[Del]@|選択したものを一覧から取り除く．|
 |@[Enter]@またはダブルクリック|キャレット位置のファイルを開く．|
 |@[Alt]@ ＋ @[Enter]@|キャレット位置のファイルのプロパティ(ダイアログ)を表示する．|
+|@[Shift]@ ＋ @[Enter]@|キャレット位置のファイルをエクスプローラーで表示する．|
 |@[Ctrl]@ ＋ @[A]@|すべて選択．|
 
 その他の操作はエクスプローラー等とほぼ同様．
@@ -58,6 +59,8 @@ bq. This work is licensed under the Creative Commons Attribution-NonCommercial-S
 
 h2. logs
 
+* 2016-01-23 - v0.96.2
+** キャレット項目をエクスプローラーで表示できるようにした．(@[Shift]@ ＋ @[Enter]@)
 * 2016-01-18 - v0.95.3
 ** D&D機能に外部モジュール "OleDragDrop.dll(ver 1.10)":http://www5d.biglobe.ne.jp/~pata/wintool.htm#OleDragDrop ((c)1998,2002 "PATA":http://www5d.biglobe.ne.jp/~pata/.) を使用できるようにした．
 ** 水平スクロールバー．
